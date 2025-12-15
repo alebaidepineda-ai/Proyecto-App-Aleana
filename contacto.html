@@ -1,0 +1,225 @@
+<!doctype html>
+<html>
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aleana</title>
+    <link href="css/framework7.bundle.min.css" rel="stylesheet">
+    <link href="css/miestilo.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet" />
+</head>
+
+<body>
+    <div id="app">
+
+        <!-- Sidebar -->
+        <section class="panel panel-left panel-cover">
+            <div class="block-title sidebar-logo">
+                <img src="img/logo.png" alt="Logo">
+            </div>
+
+            <div class="block">
+                <div class="list links-list">
+                    <ul>
+                        <li>
+                            <a href="#" class="item-link item-content no-chevron">
+                                <div class="item-media">
+                                    <span class="material-symbols-outlined">home</span>
+                                </div>
+                                <div class="item-inner">
+                                    <div class="item-title">Inicio</div>
+                                </div>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#" class="item-link item-content no-chevron">
+                                <div class="item-media">
+                                    <span class="material-symbols-outlined">menu_book_2</span>
+                                </div>
+                                <div class="item-inner">
+                                    <div class="item-title">Menú</div>
+                                </div>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#" class="item-link item-content no-chevron">
+                                <div class="item-media">
+                                    <span class="material-symbols-outlined">shopping_bag</span>
+                                </div>
+                                <div class="item-inner">
+                                    <div class="item-title">Compras</div>
+                                </div>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#" class="item-link item-content no-chevron">
+                                <div class="item-media">
+                                    <span class="material-symbols-outlined">percent_discount</span>
+                                </div>
+                                <div class="item-inner">
+                                    <div class="item-title">Ofertas</div>
+                                </div>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#" class="item-link item-content no-chevron">
+                                <div class="item-media">
+                                    <span class="material-symbols-outlined">location_on</span>
+                                </div>
+                                <div class="item-inner">
+                                    <div class="item-title">Ubicación</div>
+                                </div>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#" class="item-link item-content no-chevron">
+                                <div class="item-media">
+                                    <span class="material-symbols-outlined">settings</span>
+                                </div>
+                                <div class="item-inner">
+                                    <div class="item-title">Configuración</div>
+                                </div>
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Main View -->
+        <div class="view view-main">
+
+            <!-- Navbar -->
+            <div class="navbar navbar-bg-clr">
+                <div class="navbar-inner">
+                    <div class="right">
+                        <a href="#" class="link panel-open" data-panel="left">
+                            <i class="material-icons">more_vert</i>
+                        </a>
+                    </div>
+                    <div class="navbar-logo">
+                        <img src="img/logo.png" alt="">
+                    </div>
+                </div>
+            </div>
+
+            <!-- Page -->
+            <div class="page" data-name="contacto">
+
+                <!-- Page content -->
+                <div class="page-content fondo-champagne">
+
+                    <!-- Título -->
+                    <div class="block-title block-title-medium texto-centrado">
+                        <h1 class="titulo">Contacto</h1>
+                    </div>
+
+                    <!-- Información -->
+                    <div class="block">
+                        <div class="card bordes-redondos fondo-blanco">
+                            <div class="card-content card-content-padding cafe">
+                                No dude en ponerse en contacto con nosotros si tiene alguna pregunta sobre el libro,
+                                conferencias o consultas de los medios de comunicación.
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Formulario -->
+                    <div class="">
+                        <form class="list" id="contact">
+                            <ul>
+                                <li>
+                                    <div class="item-content item-input fondo-blanco">
+                                        <div class="item-inner">
+                                            <div class="item-title item-label cafe">Nombre</div>
+                                            <div class="item-input-wrap">
+                                                <input type="text" name="name" placeholder="Tu nombre">
+                                            </div>
+                                        </div>
+                                    </div>
+                                </li>
+                                <li>
+                                    <div class="item-content item-input fondo-blanco">
+                                        <div class="item-inner">
+                                            <div class="item-title item-label">E-mail</div>
+                                            <div class="item-input-wrap">
+                                                <input type="email" name="email" placeholder="E-mail">
+                                            </div>
+                                        </div>
+                                    </div>
+                                </li>
+                                <li>
+                                    <div class="item-content item-input fondo-blanco">
+                                        <div class="item-inner">
+                                            <div class="item-title item-label">Sujeto</div>
+                                            <div class="item-input-wrap">
+                                                <input type="text" name="subject" placeholder="Sujeto">
+                                            </div>
+                                        </div>
+                                    </div>
+                                </li>
+                                <li>
+                                    <div class="item-content item-input fondo-blanco">
+                                        <div class="item-inner">
+                                            <div class="item-title item-label">Mensaje</div>
+                                            <div class="item-input-wrap">
+                                                <textarea name="message" placeholder="Mensaje"></textarea>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </li>
+                            </ul>
+                        </form>
+
+                        <!-- Botón Enviar -->
+                        <div class="block card row fondo-blanco bordes-redondos padding">
+                            <div class="col"></div>
+                            <div class="col">
+                                <a class="button convert-form-to-data bordes-redondos3" href="#"
+                                    style="background-color: #b78456;">
+                                    <span style="color: #452216;"><b>Enviar mensaje</b></span>
+                                </a>
+                            </div>
+                            <div class="col"></div>
+                        </div>
+
+                    </div>
+
+                    <!-- Dirección y contacto -->
+                    <div class="block">
+                        <div class="card bordes-redondos fondo-blanco">
+                            <div class="card-content card-content-padding cafe">
+                                <h3>Dirección</h3>
+                                <p>Avenida República de Costa Rica, Tegucigalpa, Honduras</p>
+                                <h3>Contacto</h3>
+                                <p>Phone: +1 5589 55488 55<br>Email: info@example.com</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <br>
+                    <br>
+
+                </div>
+
+                <!-- Toolbar -->
+               <div class="toolbar toolbar-bottom" id="toolbar">
+					<div class="toolbar-inner">
+						<a href="/home/" class="link"><i class="material-icons">home</i></a>
+						<a href="/menu/" class="link"><i class="material-icons">coffee</i></a>
+						<a href="/home/" class="link"><i class="material-icons">exit_to_app</i></a>
+
+					</div>
+				</div>
+
+            </div>
+        </div>
+    </div>
+
+    <script src="js/framework7.bundle.min.js"></script>
+    <script src="js/app.js"></script>
+</body>
+
+</html>

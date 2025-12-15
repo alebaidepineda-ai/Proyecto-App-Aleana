@@ -1,0 +1,317 @@
+.navbar-logo {
+  padding: 40px 40px;
+}
+
+.navbar-logo img {
+  width: 100px;
+  max-width: 50%;
+  height: auto;
+}
+
+
+/* ===============================
+   LOGO
+=============================== */
+.sidebar-logo {
+  text-align: center;
+  padding: 20px 0;
+}
+
+.sidebar-logo img {
+  width: 120px;
+  max-width: 100%;
+  height: auto;
+}
+
+/* ===============================
+   ICONOS Y TEXTOS
+=============================== */
+.list .item-media span.material-symbols-outlined,
+.panel-left .material-symbols-outlined {
+  font-size: 22px;
+  color: #FFEABE !important;
+}
+
+.list .item-title,
+.panel-left .item-title {
+  font-size: 15px;
+  color: #FFEABE !important;
+}
+
+/* ===============================
+   FONDO TOTAL DEL SIDEBAR
+=============================== */
+.panel-left,
+.panel-left .page,
+.panel-left .panel-inner,
+.panel-left .block,
+.panel-left .list,
+.panel-left .item-content {
+  background-color: #442216 !important;
+}
+
+/* ===============================
+   ITEM ACTIVO
+=============================== */
+.panel-left .item-link.router-link-active .item-title,
+.panel-left .item-link.router-link-active .material-symbols-outlined {
+  color: #B45F0E !important;
+}
+
+/* ===============================
+   QUITAR COMPLETAMENTE RAYAS DIVISORAS
+=============================== */
+.panel-left .links-list a,
+.panel-left .links-list li {
+  border-bottom: none !important;
+}
+
+/* ===============================
+   QUITAR TODAS LAS FLECHAS
+=============================== */
+.panel-left .item-after,
+.panel-left .item-content.no-chevron::after,
+.panel-left .item-inner::after {
+  display: none !important;
+  content: none !important;
+}
+
+.panel-left .links-list a {
+  background-image: none !important;
+}
+
+/* ===============================
+   EFECTO AL TOCAR
+=============================== */
+.panel-left .item-link:active {
+  background-color: rgba(255, 234, 190, 0.12) !important;
+}
+
+.navbar-bg-clr {
+  background-color: #452216;
+}
+
+.hero {
+  background: url(../img/hero.png);
+  background-size: cover;
+  height: 400px;
+  color: #fff;
+  padding: 40px 20px;
+  text-align: left;
+}
+
+.img-full {
+  width: 100%;
+  border-radius: 10px;
+}
+
+
+
+/* Fondo REAL de la toolbar */
+.custom-toolbar .toolbar-inner {
+  background-color: #452216;
+}
+
+/* Color de los iconos */
+.custom-toolbar .material-icons {
+  color: #FBDEA2;
+  font-size: 24px;
+}
+
+/* Opcional: efecto al presionar */
+.custom-toolbar .link:active .material-icons {
+  opacity: 0.6;
+}
+
+/* Menu, Contacto y Nosotros css */
+
+:root {
+  --f7-card-footer-border-color: #f8edd7;
+  --f7-list-item-border-color: #452216;
+}
+
+.champagne {
+  color: #fbdfa2;
+}
+
+.fondo-cafe {
+  background-color: #452216;
+}
+
+#toolbar {
+  color: #fbdfa2;
+  background-color: #452216;
+}
+
+#toolbar a {
+  color: #fbdfa2;
+  text-decoration: none;
+}
+
+#navbar {
+  background-color: #452216;
+}
+
+.fondo-champagne {
+  background-color: #fbdfa2;
+}
+
+.titulo {
+  color: #b45f0e;
+}
+
+.texto-centrado {
+  text-align: center;
+}
+
+.cafe {
+  color: #452216;
+}
+
+.fondo-blanco {
+  background: #f8edd7;
+}
+
+.bordes-redondos {
+  border-radius: 20px;
+}
+
+.bordes-redondos2 {
+  border-top-left-radius: 20px;
+  border-top-right-radius: 20px;
+}
+
+.bordes-redondos3 {
+  border-radius: 10px;
+}
+
+.texto-blanco {
+  color: #f8edd7;
+}
+
+.padding {
+  padding-top: 15px;
+  padding-bottom: 15px;
+}
+
+/* Cold Coffe, Dessert, Hot Coffe, Ofertas css */
+
+.demo-card-header-pic .card-header {
+  height: 60vw;
+  background-size: cover;
+  background-position: center;
+  color: #f7ddb0;
+}
+
+.demo-card-header-pic .card-content-padding .date {
+  color: #8e8e93;
+}
+
+.coffee-bg {
+  background-color: #f7ddb0;
+}
+
+
+.custom-navbar {
+  background-color: #5a3825;
+  color: #fff;
+}
+
+.custom-navbar .title {
+  font-weight: 600;
+}
+
+.brand {
+  background: #cfa46a;
+  padding: 4px 10px;
+  border-radius: 6px;
+  font-size: 12px;
+  color: #000;
+}
+
+
+.coffee-list ul {
+  padding: 10px;
+}
+
+.coffee-card {
+  background: #FFEABE;
+  border-radius: 16px;
+  margin-bottom: 14px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, .12);
+}
+
+.coffee-card img {
+  width: 200px;
+  height: 200px;
+  border-radius: 12px;
+  object-fit: cover;
+}
+
+
+
+.titulo12 {
+  font-size: 25px;
+  font-weight: bolder;
+  color: #452216;
+
+}
+
+
+.item-subtitle {
+  font-size: 30px;
+  color: #777;
+  margin-bottom: 100px;
+}
+
+
+.price-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.price {
+  font-weight: bold;
+  font-size: 15px;
+}
+
+.add-boton {
+  background: #5a3825;
+  color: #fff;
+  font-size: 20px;
+
+}
+
+.icono1 {
+  color: #452216;
+}
+
+
+
+
+.title-with-icon .material-icons {
+  font-size: 20px;
+  color: #f4c27a;
+}
+
+
+.titulodemenu {
+  align-items: center;
+  font-weight: bolder;
+  color: #B45F0E;
+  font-size: 50px;
+  background-color: #f7ddb0;
+
+}
+
+.iconos3 {
+  font-size: 40px;
+  color: #B45F0E;
+}
+
+.titulo111 {
+  font-size: 20px;
+  color: #452216;
+  font-weight: bold;
+}
